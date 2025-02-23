@@ -1,4 +1,4 @@
-# Alarm-System-with-Raspberry-PI-5
+# 🤖 Alarm-System-with-Raspberry-PI-5
 Easy alarm system to make with a Raspberry PI 5 and it's components
 <h2>Project Overview</h2>
 <p>Our project aims to recreate a smart alarm system. When an individual passes in front of the distance sensor at a predefined distance, a sound alarm will trigger, and a red LED light will blink. An LCD screen will then prompt the individual to enter a password.</p>
