@@ -43,7 +43,7 @@
 
 ![319104169_ads1115-16-bit-adc-module_x](https://github.com/user-attachments/assets/5b7e0e69-f055-4a7e-8e17-012d0f0581f3)
 
-<h3>prototyping board</h3>
+<h3>Prototyping board</h3>
 <p>used to facilitate multiple connections</p>
 
 ![breadboard](https://github.com/user-attachments/assets/9dc16f0e-9247-41e1-8cea-2c3acc1eadb1)
